@@ -4,8 +4,8 @@ import random
 import time
 from mcstatus import JavaServer
 
-HOST = '185.83.153.52'
-PORT = 25577
+HOST = 'YOUR SERVER IP'
+PORT = YOUR PORT #default minecraft java server port is 25565
 
 BOT_CONNECT_DELAY = 10
 MAX_CONCURRENT_BOTS = 1  # Simultaneous pawns
